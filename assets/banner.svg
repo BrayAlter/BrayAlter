@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="BrayAlter terminal banner">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1C222A" stroke-width="1" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="238" rx="14" fill="#151B23" stroke="#1C222A" stroke-width="2"/>
+  <rect x="2" y="2" width="876" height="236" rx="14" fill="url(#grid)"/>
+
+  <!-- terminal title bar -->
+  <circle cx="30" cy="30" r="6" fill="#3FB950"/>
+  <circle cx="52" cy="30" r="6" fill="#30363D"/>
+  <circle cx="74" cy="30" r="6" fill="#30363D"/>
+  <line x1="2" y1="54" x2="878" y2="54" stroke="#1C222A" stroke-width="1"/>
+
+  <!-- prompt -->
+  <text x="36" y="98" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="500">
+    <tspan fill="#3FB950">$</tspan><tspan fill="#C9D1D9"> whoami</tspan>
+  </text>
+  <rect x="146" y="83" width="10" height="18" fill="#3FB950" opacity="0.85"/>
+
+  <!-- name -->
+  <text x="36" y="152" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="42" font-weight="700" fill="#F0F6FC" letter-spacing="-0.5">Josua Brian Excel</text>
+
+  <!-- metadata line -->
+  <text x="36" y="190" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#9198A1">
+    <tspan fill="#58A6FF">github.com/</tspan><tspan fill="#C9D1D9">BrayAlter</tspan><tspan fill="#9198A1"> · reverse engineering · protocol research · automation</tspan>
+  </text>
+</svg>
